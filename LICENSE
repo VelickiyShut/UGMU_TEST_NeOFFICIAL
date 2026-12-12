@@ -1,21 +1,49 @@
-MIT License
+# Лицензия на учебные материалы
 
-Copyright (c) 2026 Sava
+© 2026 ШСВ / VelickyShut. Все права защищены.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Материалы: тренажёры, конспекты, тестовые задания, схемы и подписи к рисункам
+по биохимии, анатомии и гистологии (далее — «Материалы»).
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## Что разрешено
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- Использовать Материалы для личного обучения и подготовки к экзаменам.
+- Делиться ссылкой на исходный репозиторий.
+- Копировать Материалы для некоммерческого использования в учебных группах,
+  **при условии сохранения указания авторства** («© ШСВ / VelickyShut»)
+  и ссылки на исходный репозиторий.
+- Делать собственные конспекты и заметки на основе Материалов — с указанием источника.
+
+## Что запрещено
+
+- Выдавать Материалы целиком или по частям за свои собственные.
+- Удалять, скрывать или изменять сведения об авторстве, водяной знак и метки файлов.
+- Продавать Материалы, включать их в платные курсы, приложения или подписки
+  без письменного разрешения автора.
+- Публиковать изменённые версии без явного указания, что это производная работа
+  и кто её автор.
+
+## Технические меры защиты
+
+Файлы распространяются в запечатанном виде: содержимое зашифровано (AES-256-GCM),
+сжато и подписано электронной подписью Ed25519. Подпись привязана к имени автора,
+пути файла и SHA-256 его содержимого.
+
+Проверить подлинность и целостность любого файла можно командой:
+
+```
+node tools/seal/verify.mjs --dir .
+```
+
+Открытый ключ проверки лежит в `MANIFEST.json`. Любое изменение содержимого
+или подмена авторства делает подпись недействительной.
+
+## Отказ от ответственности
+
+Материалы предназначены только для учебных целей и не являются медицинской
+рекомендацией. Автор не несёт ответственности за использование информации
+при принятии клинических решений.
+
+---
+
+По вопросам использования, сотрудничества и разрешений: автор репозитория.
